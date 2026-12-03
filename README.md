@@ -11,7 +11,7 @@ The application uses **Firebase Authentication** for secure login, supports **bi
 
 The repository contains a single Android Studio project:
 
-1. **SmartFinanceAssistant** – Java-based Android application.
+1. **WalletWay** – Java-based Android application.
 
 ---
 
@@ -127,7 +127,7 @@ The application follows a layered architecture with the Repository pattern.
 Launcher icons, drawables and values folders are not listed.
 
 ```text
-SmartFinanceAssistant/
+WalletWay/
 │
 ├── .gitignore
 ├── build.gradle
@@ -240,12 +240,12 @@ SmartFinanceAssistant/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/twaske2-dotcom/SmartFinanceAssistant.git
+git clone https://github.com/twaske2-dotcom/WalletWay.git
 ```
 
 ### Step 2: Open in Android Studio
 
-Open the `SmartFinanceAssistant` folder in Android Studio and let Gradle sync.
+Open the `WalletWay` folder in Android Studio and let Gradle sync.
 
 ### Step 3: Configure Firebase
 
