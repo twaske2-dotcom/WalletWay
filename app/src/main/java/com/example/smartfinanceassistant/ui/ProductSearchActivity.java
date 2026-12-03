@@ -36,7 +36,7 @@ public class ProductSearchActivity extends AppCompatActivity {
     private ProductAdapter productAdapter;
 
     private static final String API_KEY =
-            "87e7675cb0mshbe1e71d0b728763p1d8bb5jsnb9f0254d53d6";
+            "YOUR_RAPIDAPI_KEY"; // Add your own RapidAPI key here. Never commit a real key.
     private static final String API_HOST =
             "real-time-amazon-data.p.rapidapi.com";
 
